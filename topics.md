@@ -122,6 +122,7 @@
 - [koa](#koa)
 - [kotlin](#kotlin)
 - [language](#language)
+- [large-language-models](#large-language-models)
 - [latex](#latex)
 - [learn-to-code](#learn-to-code)
 - [library](#library)
@@ -1195,6 +1196,10 @@
 - [witheve/Eve](https://github.com/witheve/Eve) - Better tools for thought
 - [golang/go](https://github.com/golang/go) - The Go programming language
 - [rust-lang/rust](https://github.com/rust-lang/rust) - Empowering everyone to build reliable and efficient software.
+
+## large-language-models 
+
+- [llm-tools/embedJs](https://github.com/llm-tools/embedJs) - A NodeJS RAG framework to easily work with LLMs and embeddings
 
 ## latex 
 
