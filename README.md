@@ -436,7 +436,6 @@
 - [react/create-react-app](https://github.com/react/create-react-app) - Set up a modern web app by running one command.
 - [pankona/geogeo](https://github.com/pankona/geogeo) - 
 - [diescake/dash-holiday-creator](https://github.com/diescake/dash-holiday-creator) - dash-holiday-creator creates the best holidays for you !!
-- [aws/amazon-cognito-identity-js](https://github.com/aws/amazon-cognito-identity-js) - Amazon Cognito Identity SDK for JavaScript
 - [yarnpkg/yarn](https://github.com/yarnpkg/yarn) - The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry
 - [electron-userland/spectron](https://github.com/electron-userland/spectron) - DEPRECATED: 🔎 Test Electron apps using ChromeDriver
 - [Dogfalo/materialize](https://github.com/Dogfalo/materialize) - Materialize, a CSS Framework based on Material Design
@@ -1017,6 +1016,7 @@
 - [ngrx/example-app](https://github.com/ngrx/example-app) - Example app showcasing the ngrx platform
 - [mgechev/angular-seed](https://github.com/mgechev/angular-seed) - 🌱 [Deprecated] Extensible, reliable, modular, PWA ready starter project for Angular (2 and beyond) with statically typed build and AoT compilation
 - [material-components/material-components-web](https://github.com/material-components/material-components-web) - Modular and customizable Material Design UI components for the web
+- [aws/amazon-cognito-identity-js](https://github.com/aws/amazon-cognito-identity-js) - Amazon Cognito Identity SDK for JavaScript
 - [danvk/source-map-explorer](https://github.com/danvk/source-map-explorer) - Analyze and debug space usage through source maps
 - [vmware-archive/clarity-seed](https://github.com/vmware-archive/clarity-seed) - This is a repository for a seed project that includes Clarity Design System's dependencies.
 - [microsoft/TypeScriptSamples](https://github.com/microsoft/TypeScriptSamples) - Community Driven Samples for TypeScript
