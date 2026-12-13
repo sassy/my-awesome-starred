@@ -647,7 +647,7 @@
 - [honojs/hono](https://github.com/honojs/hono) - Web framework built on Web Standards
 - [garronej/denoify](https://github.com/garronej/denoify) - 🦕For NPM module authors that would like to support Deno but do not want to write and maintain a port.
 - [denoland/deno](https://github.com/denoland/deno) - A modern runtime for JavaScript and TypeScript.
-- [i18next/i18next](https://github.com/i18next/i18next) - i18next: learn once - translate everywhere
+- [i18next/i18next](https://github.com/i18next/i18next) - Your site or app in more languages. Every text in a plain file in your repo.
 
 ## deployment 
 
@@ -1122,7 +1122,7 @@
 - [shipitjs/shipit](https://github.com/shipitjs/shipit) - Universal automation and deployment tool ⛵️
 - [sindresorhus/gulp-mocha](https://github.com/sindresorhus/gulp-mocha) - Run Mocha tests
 - [nwjs/nw.js](https://github.com/nwjs/nw.js) - Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies.
-- [i18next/i18next](https://github.com/i18next/i18next) - i18next: learn once - translate everywhere
+- [i18next/i18next](https://github.com/i18next/i18next) - Your site or app in more languages. Every text in a plain file in your repo.
 - [browserify/browserify](https://github.com/browserify/browserify) - browser-side require() the node.js way
 - [electron/electron](https://github.com/electron/electron) - :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS
 - [apache/cordova-android](https://github.com/apache/cordova-android) - Apache Cordova Android
@@ -1394,7 +1394,7 @@
 - [shelljs/shelljs](https://github.com/shelljs/shelljs) - :shell: Portable Unix shell commands for Node.js
 - [sindresorhus/gulp-mocha](https://github.com/sindresorhus/gulp-mocha) - Run Mocha tests
 - [nwjs/nw.js](https://github.com/nwjs/nw.js) - Call all Node.js modules directly from DOM/WebWorker and enable a new way of writing applications with all Web technologies.
-- [i18next/i18next](https://github.com/i18next/i18next) - i18next: learn once - translate everywhere
+- [i18next/i18next](https://github.com/i18next/i18next) - Your site or app in more languages. Every text in a plain file in your repo.
 - [jaredhanson/passport](https://github.com/jaredhanson/passport) - Simple, unobtrusive authentication for Node.js.
 - [redis/node-redis](https://github.com/redis/node-redis) - Redis Node.js client
 - [mongodb/node-mongodb-native](https://github.com/mongodb/node-mongodb-native) - The official MongoDB Node.js driver
